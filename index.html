@@ -1,0 +1,84 @@
+html  
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>StudyRent Pro</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+<body>
+<nav class="navbar">
+    <h2>StudyRent Pro</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">tools</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+<header>
+    <h1>📚 StudyRent Pro</h1>
+    <p class="quote">"Rent what you need, learn what you want"</p>
+    <p>Smart way to rent your study tools ✨</p>
+</header>
+<section class="student-info">
+    <h2>👩‍🎓 Your Info</h2>
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <button onclick="saveInfo()">Save</button>
+</section>
+<section class="products">
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8"
+        <h3>Laptop</h3>
+        <p>High performance laptop</p>
+        <span class="price">3000 DA / day</span>
+        <button onclick="rentItem('Laptop')">Rent</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=60">
+        <h3>Calculator</h3>
+        <p>Scientific calculator</p>
+        <span class="price">500 DA / day</span>
+        <button onclick="rentItem('Calculator')">Rent</button>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1456324504439-367cee3b3c32">
+        <h3>Summaries</h3>
+        <p>study notes & course summaries</p>
+        <span class="price">700 DA / day</span>
+        <button onclick="rentItem('Summaries')">Rent</button>
+    </div>
+
+</section>
+
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h2 id="popupText"></h2>
+        <button onclick="closePopup()">Close</button>
+    </div>
+</div>
+<section class="site-rating">
+    <h2>🌟 Rate Our Website</h2>
+    <p>How do you find StudyRent?</p>
+
+    <div class="stars">
+        <span>⭐</span>
+        <span>⭐</span>
+        <span>⭐</span>
+        <span>⭐</span>
+        <span>⭐</span>
+    </div>
+
+    <button onclick="alert('Thanks for your feedback 💜')">
+        Submit Rating
+    </button>
+</section>
+<footer>
+    <p>© 2026 StudyRent Pro</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
